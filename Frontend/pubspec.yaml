@@ -1,0 +1,12 @@
+name: employee_management
+description: Employee Management System Frontend
+version: 1.0.0
+environment:
+sdk: ">=3.0.0 <4.0.0"
+dependencies:
+flutter:
+sdk: flutter
+http: ^1.2.0
+shared_preferences: ^2.2.2
+flutter:
+uses-material-design: true
